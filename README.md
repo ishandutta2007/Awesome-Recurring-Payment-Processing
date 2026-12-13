@@ -44,9 +44,9 @@ The **subscription billing & recurring payments market** is estimated at **$15�
 
 ## 🛠 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Each badge links to the repo's stargazers page.*
+*Sorted by GitHub_Stars (descending). Each badge links to the repo's stargazers page.*
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Hyperswitch](https://github.com/juspay/hyperswitch)** | [![Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers) | Open-source payments switch (46.7k ⭐) — unified API for 50+ payment processors, supports subscriptions, mandates, refunds, reconciliation. Built by Juspay. |
 | **[Lago](https://github.com/getlago/lago)** | [![Stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers) | Open-source usage-based billing engine (11k ⭐) — metering, plan management, invoicing, dunning, customer portal. Self-hosted alternative to Chargebee/Stripe Billing. |
@@ -71,7 +71,7 @@ The **subscription billing & recurring payments market** is estimated at **$15�
 
 1. **Fork** the repo.
 2. **Add/edit** entries in `README.md` (follow existing table format).
-3. **Include**: name, link, 1–2 sentence description, pricing, free tier, company size (for SaaS) or stars (for OSS).
+3. **Include**: name, link, 1–2 sentence description, pricing, free tier, company size (for SaaS) or GitHub_Stars (for OSS).
 4. **Submit PR** with a short explanation.
 
 ⭐ **Star the repo** if you find it useful!
